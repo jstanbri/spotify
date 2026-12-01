@@ -8,3 +8,4 @@ Unselected_Playlist.csv
 Upbeat_Dance_Playlist.csv
 .vscode/settings.json
 .env
+__pycache__/
